@@ -1,0 +1,132 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.App {
+  max-width: 600px;
+  width: 100%;
+  margin: 40px auto;
+  background: rgb(59, 139, 186);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: rgb(37, 79, 163);
+  padding: 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-weight: 500;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.stats div {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.stats span {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+.task-input {
+  display: flex;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.task-input button {
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.task-input button:hover {
+  background: #3a57d1;
+}
+
+.task-list {
+  padding: 20px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2b5a89;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.task-item.completed {
+  background: #e6f4ea;
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.task-buttons button {
+  margin-left: 8px;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.task-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.toggle-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.undo-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
